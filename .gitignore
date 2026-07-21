@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.npm-cache/
+.vite/
+.qa/
+*.local
+.DS_Store
+.git.bak-*
+# Local font binaries for personal use only. Do not publish these files.
+public/fonts/*.ttf
+public/fonts/*.ttc
+public/fonts/*.otf
+public/fonts/**/*.ttf
+public/fonts/**/*.ttc
+public/fonts/**/*.otf
+public/fonts/private/
